@@ -1,0 +1,33 @@
+{
+  "name": "open-profound",
+  "version": "0.1.0",
+  "description": "Open-source, self-hosted alternative to Profound, Otterly.ai, Peec AI & AthenaHQ — track AI citations and deterministic agent-readiness signals with one command.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "open-profound": "./bin/open-profound.mjs"
+  },
+  "scripts": {
+    "start": "node bin/open-profound.mjs serve",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/emirflux/open-profound.git"
+  },
+  "keywords": [
+    "profound-alternative",
+    "otterly-alternative",
+    "peec-ai",
+    "athenahq",
+    "geo",
+    "aeo",
+    "ai-search",
+    "self-hosted",
+    "llms-txt",
+    "ucp"
+  ]
+}
